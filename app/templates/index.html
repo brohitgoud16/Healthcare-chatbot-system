@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CareConnect Healthcare Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <div class="brand">CareConnect</div>
+      <div class="subtitle">24/7 Healthcare Support Assistant</div>
+    </div>
+    <span class="status">● Online</span>
+  </header>
+
+  <main class="layout">
+    <section class="hero">
+      <div class="hero-icon">+</div>
+      <h1>How can I help you today?</h1>
+      <p>Ask about appointments, hospital services, medicines, timings, or general symptom information.</p>
+
+      <div class="quick-grid">
+        <button class="quick" data-message="I want to book a doctor appointment">📅 Book an appointment</button>
+        <button class="quick" data-message="What hospital services are available?">🏥 Hospital services</button>
+        <button class="quick" data-message="I need a medicine reminder">💊 Medicine guidance</button>
+        <button class="quick" data-message="I have a headache">🩺 Symptom guidance</button>
+      </div>
+
+      <div class="notice">
+        <strong>Safety notice:</strong> This academic chatbot provides general information only.
+        It does not diagnose conditions or replace professional medical care.
+      </div>
+    </section>
+
+    <section class="chat-card">
+      <div id="messages" class="messages">
+        <div class="message bot">
+          <div class="bubble">Hello! I’m CareConnect. Tell me what you need help with.</div>
+        </div>
+      </div>
+
+      <div class="input-row">
+        <button id="micBtn" class="icon-btn" title="Voice input">🎙️</button>
+        <input id="messageInput" type="text" placeholder="Type your message..." autocomplete="off">
+        <button id="sendBtn" class="send-btn">Send</button>
+      </div>
+      <div id="voiceStatus" class="voice-status"></div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

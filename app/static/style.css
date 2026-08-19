@@ -1,0 +1,85 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f8fb;
+  color: #18324a;
+}
+
+.topbar {
+  background: #ffffff;
+  border-bottom: 1px solid #dce7ef;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand { font-size: 24px; font-weight: 700; color: #147d92; }
+.subtitle { margin-top: 3px; color: #6b7c8c; font-size: 13px; }
+.status { color: #2c9c65; font-size: 14px; font-weight: 600; }
+
+.layout {
+  max-width: 1180px;
+  margin: 45px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 28px;
+}
+
+.hero, .chat-card {
+  background: white;
+  border: 1px solid #dce7ef;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(30, 65, 90, .06);
+}
+
+.hero { padding: 34px; }
+.hero-icon {
+  width: 48px; height: 48px; border-radius: 14px;
+  display: grid; place-items: center;
+  background: #e7f7f7; color: #147d92;
+  font-size: 28px; font-weight: bold;
+}
+h1 { margin-bottom: 10px; }
+.hero p { color: #687d8f; line-height: 1.6; }
+
+.quick-grid { display: grid; gap: 10px; margin-top: 25px; }
+.quick {
+  text-align: left; border: 1px solid #dbe8ef; background: #f9fcfd;
+  border-radius: 12px; padding: 14px; cursor: pointer;
+}
+.quick:hover { background: #edf8fa; }
+
+.notice {
+  margin-top: 25px; padding: 14px; border-radius: 12px;
+  background: #fff8e7; color: #6f5b2b; font-size: 13px; line-height: 1.5;
+}
+
+.chat-card { display: flex; flex-direction: column; min-height: 570px; }
+.messages { flex: 1; padding: 25px; overflow-y: auto; }
+.message { display: flex; margin-bottom: 15px; }
+.message.user { justify-content: flex-end; }
+.bubble {
+  max-width: 78%; padding: 12px 15px; border-radius: 15px;
+  background: #eef5f8; line-height: 1.5;
+}
+.user .bubble { background: #147d92; color: white; }
+
+.input-row { padding: 15px; border-top: 1px solid #e1e9ee; display: flex; gap: 8px; }
+input {
+  flex: 1; border: 1px solid #ccdbe4; border-radius: 10px;
+  padding: 13px; font-size: 15px; outline: none;
+}
+.icon-btn, .send-btn {
+  border: 0; border-radius: 10px; padding: 0 16px; cursor: pointer;
+}
+.icon-btn { background: #edf5f7; }
+.send-btn { background: #147d92; color: white; font-weight: 600; }
+.voice-status { padding: 0 17px 12px; color: #708492; font-size: 12px; }
+
+@media (max-width: 850px) {
+  .layout { grid-template-columns: 1fr; margin-top: 20px; }
+}

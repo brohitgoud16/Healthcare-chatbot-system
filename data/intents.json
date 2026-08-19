@@ -1,0 +1,15 @@
+{
+  "project": "CareConnect Healthcare Chatbot",
+  "purpose": "Academic demonstration of patient-support conversation flows",
+  "intents": [
+    "greeting",
+    "appointment",
+    "medication",
+    "hospital",
+    "hours",
+    "emergency",
+    "symptom",
+    "thanks",
+    "unknown"
+  ]
+}
